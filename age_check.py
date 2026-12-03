@@ -1,3 +1,3 @@
 def is_adult(age):
     print("checking age", age)
-    return age > 18
+    return age >= 18
